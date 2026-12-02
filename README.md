@@ -1,4 +1,4 @@
-# 🌿 Guia Definitivo do Assistente GitHub - Avaliação AV03
+# 🌿 Projeto Íris - Avaliação AV03
 ### Machine Learning Aplicado - Curso Técnico em Inteligência Artificial
 **GOVERNO DO ESTADO DO AMAZONAS | CENTRO DE EDUCAÇÃO TECNOLÓGICA DO AMAZONAS (CETAM)- UNIDADE GALILEIA**
 
@@ -74,17 +74,4 @@ O repositório foi organizado com separação modular por questão, contendo a p
 
 ---
 
-## 🛠️ Como Adicionar e Publicar no Seu GitHub
 
-1. Faça o download do arquivo compactado `repositorio_av03_github.zip`.
-2. Extraia o conteúdo no seu computador.
-3. Abra o terminal na pasta extraída e execute os comandos:
-
-```bash
-git init
-git add .
-git commit -m "Adiciona repositório estruturado da Avaliação AV03 com READMEs e gráficos"
-git branch -M main
-git remote add origin https://github.com/SEU_USUARIO/NOME_DO_REPOSITORIO.git
-git push -u origin main
-```
