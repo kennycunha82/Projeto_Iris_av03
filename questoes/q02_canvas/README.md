@@ -46,9 +46,9 @@ Critério Mensurável: *'Alcançar acurácia global >= 0,93 e recall >= 0,90 em 
 
 ## 📊 Visualização de Resultados
 
-![Gráfico Questão 02](grafico_q02_vazamento.png)
 
-- 🔗 **Link direto para a imagem**: [grafico_q02_vazamento.png](grafico_q02_vazamento.png)
+
+- 🔗 **Link direto para a imagem**: [grafico_q02_vazamento.png](questoes/q02_canvas/canvas.png.jpg)
 
 ---
 
