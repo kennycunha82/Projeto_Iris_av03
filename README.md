@@ -1,6 +1,6 @@
 # 🌿 Guia Definitivo do Assistente GitHub - Avaliação AV03
 ### Machine Learning Aplicado - Curso Técnico em Inteligência Artificial
-**GOVERNO DO ESTADO DO AMAZONAS | CENTRO DE EDUCAÇÃO TECNOLÓGICA DO AMAZONAS (CETAM)**
+**GOVERNO DO ESTADO DO AMAZONAS | CENTRO DE EDUCAÇÃO TECNOLÓGICA DO AMAZONAS (CETAM)- UNIDADE GALILEIA**
 
 ---
 
