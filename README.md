@@ -4,9 +4,8 @@
 | **Curso** | Técnico de Nível Médio em Inteligência Artificial |
 | **Componente Curricular** | Machine Learning Aplicado — 60h |
 | **Professora** | Priscila Gonçalves |
-| **Aluno 1** |  |
-| **Aluno 2** |  |
-| **Aluno 3** |  |
+| **Aluno 1** | Wallason Silva e Silva |
+| **Aluno 2** | Kenny da Silva Cunha |
 | **Turma / Turno** | 2026/1 — Noturno |
 | **Avaliação** | AV03 — Caderno de 20 Questões + Notebook Colab + Entrega Técnica GitHub |
 | **Semente de Reprodutibilidade** | `SEED = 42` |
