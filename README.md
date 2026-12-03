@@ -1,7 +1,15 @@
-# 🌿 Projeto Íris - Avaliação AV03
-### Machine Learning Aplicado - Curso Técnico em Inteligência Artificial
-### Alunos: Kenny da Silva Cunha / Wallason Silva e Silva
-**GOVERNO DO ESTADO DO AMAZONAS | CENTRO DE EDUCAÇÃO TECNOLÓGICA DO AMAZONAS (CETAM)- UNIDADE GALILEIA**
+| Campo | Informação |
+|---|---|
+| **Instituição** | CETAM — Centro de Educação Tecnológica do Amazonas (Manaus - AM) |
+| **Curso** | Técnico de Nível Médio em Inteligência Artificial |
+| **Componente Curricular** | Machine Learning Aplicado — 60h |
+| **Professora** | Priscila Gonçalves |
+| **Aluno 1** |  |
+| **Aluno 2** |  |
+| **Aluno 3** |  |
+| **Turma / Turno** | 2026/1 — Noturno |
+| **Avaliação** | AV03 — Caderno de 20 Questões + Notebook Colab + Entrega Técnica GitHub |
+| **Semente de Reprodutibilidade** | `SEED = 42` |
 
 ---
 
